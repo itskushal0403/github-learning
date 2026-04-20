@@ -1,0 +1,10 @@
+#Install the libraries and frameworks according to requirements.txt
+
+#Go to this file ->download it-> save it in checkpoints folder which Is inside main directory. "https://drive.google.com/file/d/1LdmdM-aVg-p_FYORilctHqntg3l7S-mF/view?usp=sharing".
+
+
+#For demo -> python demo.py
+
+#for evaluation ->evaluation.py
+
+# Note: Due to size limit in google form, we saved model on drive because it was of heavy size.

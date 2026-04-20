@@ -1,0 +1,15 @@
+nohup: ignoring input
+
+====================================================
+  Geometry-SSL  Interactive Demo
+  Inference device : cpu
+====================================================
+  Loading model weights...
+  Checkpoint      : epoch 170,  loss 0.0050
+  Loading ModelNet40 test set...
+  -> Loaded 2 HDF5 files | Total samples: 2468
+  Test samples    : 2468
+  Pre-computing embeddings for all test samples...
+  (This runs once. All UI queries will be instant after.)
+/home/m25csa016/Geometry-SSL_server/app.py:553: UserWarning: The parameters have been moved from the Blocks constructor to the launch() method in Gradio 6.0: theme, css. Please pass these parameters to launch() instead.
+  with gr.Blocks(
